@@ -1,6 +1,6 @@
 # User guide
 
-Version 0.5.1 · Windows 10/11 x64 · fully offline
+Version 0.5.2 · Windows 10/11 x64 · fully offline
 
 This guide describes how to use the application once it is running. For download, extraction and
 the first launch, see [QUICKSTART.md](QUICKSTART.md). Screenshots of the English interface are in

@@ -5,13 +5,13 @@ Windows 10/11 x64. No installation, no internet connection, no administrator rig
 ## 1. Get the archive
 
 Download the release archive from Zenodo — DOI
-[10.5281/zenodo.24198739](https://doi.org/10.5281/zenodo.24198739) — and check its integrity:
+[10.5281/zenodo.24972995](https://doi.org/10.5281/zenodo.24972995) — and check its integrity:
 
 ```powershell
-(Get-FileHash .\shipdiag-v0.5.1-win-x64.zip -Algorithm SHA256).Hash
+(Get-FileHash .\shipdiag-v0.5.2-win-x64.zip -Algorithm SHA256).Hash
 ```
 
-The archive is `shipdiag-v0.5.1-win-x64.zip` (4,370,640,185 bytes); its checksum and the rest of the
+The archive is `shipdiag-v0.5.2-win-x64.zip` (4,370,641,009 bytes); its checksum and the rest of the
 payload list are in [DEPOSIT.md](DEPOSIT.md).
 
 ## 2. Extract

@@ -1,7 +1,7 @@
 {
   "name": "ship-diagnosis-frontend",
   "private": true,
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "船舶故障诊断系统 桌面前端（静态原型）",
   "scripts": {
     "dev": "vite",
